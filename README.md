@@ -23,6 +23,14 @@ A proposta é facilitar essas tarefas sem exigir o envio dos documentos a um ser
 - Geração de documentos com QR Code;
 - Histórico e cache local.
 
+## 📸 Capturas de tela
+
+### Ferramentas para PDF
+![Painel de ferramentas do PDF Studio](pdf-studio-ferramentas.jpg)
+
+### Editor de documentos
+![Editor de documentos em funcionamento](pdf-studio-editor.jpg)
+
 ## Tecnologias utilizadas
 
 - HTML5, CSS3 e JavaScript
